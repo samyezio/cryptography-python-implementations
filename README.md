@@ -1,17 +1,36 @@
 # cryptography-python-implementations
 
-•	Développement de modules de chiffrement et déchiffrement en Python
+Développement de modules de **chiffrement / déchiffrement** en **Python**, avec implémentation et tests de plusieurs primitives cryptographiques.
 
-•	Implémentation et tests de :
+## Objectifs
+- Implémenter des algorithmes cryptographiques en Python
+- Tester et comparer leurs comportements
+- Comprendre les **cas d’usage**, **forces** et **limites** de chaque algorithme
 
- o	Chiffrement symétrique : AES, DES, Caesar, Vigenère
- 
- o	Chiffrement asymétrique : RSA
- 
- o	Échange de clés : Diffie-Hellman
- 
- o	Fonctions de hachage : MD5, SHA
- 
- o	Signature numérique : DSA
- 
-•	Analyse des cas d’usage, forces et limites de chaque algorithme
+## Contenu
+### Chiffrement symétrique
+- **AES**
+- **DES**
+- **Caesar**
+- **Vigenère**
+
+### Chiffrement asymétrique
+- **RSA**
+
+### Échange de clés
+- **Diffie–Hellman**
+
+### Fonctions de hachage
+- **MD5**
+- **SHA** (ex: SHA-1 / SHA-256 selon l’implémentation)
+
+### Signature numérique
+- **DSA**
+
+## Analyse
+Pour chaque algorithme, ce dépôt inclut une analyse (ou notes) sur :
+- Cas d’usage typiques
+- Avantages (sécurité, performance, simplicité, etc.)
+- Limites (faiblesses connues, contraintes, contexte d’utilisation)
+
+---
